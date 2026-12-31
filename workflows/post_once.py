@@ -1,0 +1,20 @@
+Name: BOT_TOKEN
+Secret: 7352456820:AAH33FONeb2TvF-L6FgF7BlaVdPHUBlonZ8
+
+
+Name: TMDB_KEY
+Secret: e077782197f5496cc71bab8761a505dd
+
+
+Name: CHANNEL
+Secret: @WorldofDrama2
+Name: BOT_TOKEN
+Secret: 7352456820:AAH33FONeb2TvF-L6FgF7BlaVdPHUBlonZ8
+
+
+Name: TMDB_KEY
+Secret: e077782197f5496cc71bab8761a505dd
+
+
+Name: CHANNEL
+Secret: @WorldofDrama2
